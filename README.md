@@ -1,4 +1,4 @@
-# Autoclicker Pro
+# Fastclicker - A Modern, Plugin-Extensible Auto Clicker for Windows
 
 ![Python](https://img.shields.io/badge/Python-3.8%2B-blue)
 ![Build](https://img.shields.io/badge/build-PyInstaller-orange)
@@ -10,7 +10,7 @@
 
 ## Overview
 
-**Autoclicker Pro** is a high tier, plugin-extensible desktop auto clicker for Windows. It features a modern PyQt5 GUI, robust threading, safe architecture, and a flexible plugin system. Designed for reliability and extensibility, it is suitable for gaming, automation, and productivity tasks.
+**Fastclicker** is a high tier, plugin-extensible desktop auto clicker for Windows. It features a modern PyQt5 GUI, robust threading, safe architecture, and a flexible plugin system. Designed for reliability and extensibility, it is suitable for gaming, automation, and productivity tasks.
 
 ---
 
